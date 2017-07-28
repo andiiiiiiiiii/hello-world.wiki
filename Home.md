@@ -1,0 +1,3 @@
+Welcome to the hello-world wiki!
+
+This is used to document all kinds of stuff...
